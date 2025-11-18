@@ -8,14 +8,8 @@ A modern, responsive landing page for WhatNxt - a comprehensive CUET (Common Uni
 - **Vite 7** - Fast build tool and dev server
 - **Tailwind CSS 4** - Utility-first CSS framework
 - **Lucide React** - Beautiful icon library
-- **Swiper** - Touch slider component library
 
 ## ✨ Features
-
-### Core Functionality
-- **CUET Preparation** - Select subjects, view chapters & topics, practice with previous year papers, and track progress
-- **Bright Communities** - Join thriving academic communities for mutual learning and growth
-- **University Explorer** - Explore CUET participating universities, check courses, eligibility, fees, and admission details
 
 ### Key Sections
 - Hero section with compelling call-to-action
